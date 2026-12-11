@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python caches & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment overrides
+.env
+
+# Runtime database & ML artifacts
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite*
+artifacts/*.joblib
+artifacts/*.json
+
+# Streamlit skill symlinks & editor/OS files
+.agents/
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+*.pdf
